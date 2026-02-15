@@ -1,0 +1,24 @@
+DATASET: market_prices
+==================================================
+
+ROWS:
+247
+
+COLUMNS:
+['ingestion_timestamp', 'symbol', 'exchange', 'asset_type', 'datetime', 'open', 'high', 'low', 'close', 'adjusted_close', 'volume', 'currency', 'data_source', 'dividend', 'split_ratio', 'vwap', 'open_interest']
+
+DESCRIBE:
+                     ingestion_timestamp       symbol exchange asset_type                          datetime         open         high  ...        volume  currency  data_source  dividend split_ratio vwap open_interest
+count                                247          247      247        247                               247   247.000000   247.000000  ...  2.470000e+02       247          247         0           0    0             0
+unique                               NaN            1        1          1                               NaN          NaN          NaN  ...           NaN         1            1         0           0    0             0
+top                                  NaN  RELIANCE.NS      NSE     equity                               NaN          NaN          NaN  ...           NaN       INR     yfinance       NaN         NaN  NaN           NaN
+freq                                 NaN          247      247        247                               NaN          NaN          NaN  ...           NaN       247          247       NaN         NaN  NaN           NaN
+mean    2026-02-15 09:06:32.361610+00:00          NaN      NaN        NaN  2025-08-11 16:07:46.396761+00:00  1408.335020  1419.910733  ...  1.131201e+07       NaN          NaN       NaN         NaN  NaN           NaN
+min     2026-02-15 09:06:32.359836+00:00          NaN      NaN        NaN         2025-02-10 00:00:00+00:00  1132.199951  1171.250000  ...  0.000000e+00       NaN          NaN       NaN         NaN  NaN           NaN
+25%     2026-02-15 09:06:32.359836+00:00          NaN      NaN        NaN         2025-05-15 12:00:00+00:00  1373.000000  1381.949951  ...  7.834664e+06       NaN          NaN       NaN         NaN  NaN           NaN
+50%     2026-02-15 09:06:32.359836+00:00          NaN      NaN        NaN         2025-08-11 00:00:00+00:00  1418.000000  1423.800049  ...  1.029814e+07       NaN          NaN       NaN         NaN  NaN           NaN
+75%     2026-02-15 09:06:32.359836+00:00          NaN      NaN        NaN         2025-11-11 12:00:00+00:00  1484.900024  1495.750000  ...  1.348057e+07       NaN          NaN       NaN         NaN  NaN           NaN
+max     2026-02-15 09:06:32.376917+00:00          NaN      NaN        NaN         2026-02-09 00:00:00+00:00  1593.000000  1611.800049  ...  3.253897e+07       NaN          NaN       NaN         NaN  NaN           NaN
+std                                  NaN          NaN      NaN        NaN                               NaN   104.349555   103.493290  ...  5.109881e+06       NaN          NaN       NaN         NaN  NaN           NaN
+
+[11 rows x 17 columns]

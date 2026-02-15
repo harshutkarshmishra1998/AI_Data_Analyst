@@ -1,0 +1,23 @@
+DATASET: news_events
+==================================================
+
+ROWS:
+98
+
+COLUMNS:
+['ingestion_timestamp', 'news_id', 'published_timestamp', 'source', 'title', 'description', 'full_text', 'url', 'language', 'region', 'event_type', 'related_symbols', 'relevance_score', 'data_source']
+
+DESCRIBE:
+                     ingestion_timestamp                              news_id               published_timestamp              source  ...   event_type related_symbols relevance_score data_source
+count                                 98                                   98                                98                  98  ...           98              98               0          98
+unique                               NaN                                   98                               NaN                  37  ...            1              98               0           1
+top                                  NaN  stock market_0_2026-02-14T09:00:50Z                               NaN  The Times of India  ...  market_news              []             NaN     newsapi
+freq                                 NaN                                    1                               NaN                  19  ...           98               1             NaN          98
+mean    2026-02-15 09:11:06.542756+00:00                                  NaN  2026-02-14 01:58:16.438775+00:00                 NaN  ...          NaN             NaN             NaN         NaN
+min     2026-02-15 09:11:06.542343+00:00                                  NaN         2026-02-13 21:05:00+00:00                 NaN  ...          NaN             NaN             NaN         NaN
+25%     2026-02-15 09:11:06.542343+00:00                                  NaN  2026-02-13 22:04:11.750000+00:00                 NaN  ...          NaN             NaN             NaN         NaN
+50%     2026-02-15 09:11:06.542343+00:00                                  NaN  2026-02-14 01:21:14.500000+00:00                 NaN  ...          NaN             NaN             NaN         NaN
+75%     2026-02-15 09:11:06.543649+00:00                                  NaN  2026-02-14 04:57:48.500000+00:00                 NaN  ...          NaN             NaN             NaN         NaN
+max     2026-02-15 09:11:06.543649+00:00                                  NaN         2026-02-14 09:00:50+00:00                 NaN  ...          NaN             NaN             NaN         NaN
+
+[10 rows x 14 columns]
